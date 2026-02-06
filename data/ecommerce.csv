@@ -1,0 +1,51 @@
+order_id,customer_id,product_id,product_name,category,quantity,unit_price,revenue,order_date,customer_name,customer_email,shipping_city,shipping_country,payment_method,order_status
+1001,C001,P101,Wireless Mouse,Electronics,2,29.99,59.98,2026-01-05,John Smith,john.smith@email.com,New York,USA,Credit Card,Delivered
+1002,C002,P102,USB-C Cable,Electronics,3,12.99,38.97,2026-01-06,Jane Doe,jane.doe@email.com,Los Angeles,USA,PayPal,Delivered
+1003,C003,P103,Laptop Stand,Office,1,79.99,79.99,2026-01-07,Bob Wilson,bob.wilson@email.com,Chicago,USA,Credit Card,Delivered
+1004,C001,P104,Mechanical Keyboard,Electronics,1,149.99,149.99,2026-01-08,John Smith,john.smith@email.com,New York,USA,Credit Card,Delivered
+1005,C004,P105,Monitor Light Bar,Electronics,1,45.99,-45.99,2026-01-09,Alice Brown,alice.brown@email.com,Houston,USA,Debit Card,Refunded
+1006,C005,P106,Desk Organizer,Office,2,24.99,49.98,2026-01-10,Charlie Davis,charlie.davis@email.com,Phoenix,USA,Credit Card,Delivered
+1007,C006,P101,Wireless Mouse,Electronics,1,29.99,29.99,2026-01-11,Diana Evans,diana.evans@email.com,Philadelphia,USA,PayPal,Delivered
+1008,C007,P107,Webcam HD,Electronics,1,89.99,,2026-01-12,Edward Foster,edward.foster@email.com,San Antonio,USA,Credit Card,Processing
+1009,C008,P108,Noise Canceling Headphones,Electronics,1,199.99,199.99,2026-01-13,Fiona Garcia,fiona.garcia@email.com,San Diego,USA,Credit Card,Delivered
+1010,C009,P109,Ergonomic Chair,Furniture,1,399.99,-399.99,2026-01-14,George Harris,george.harris@email.com,Dallas,USA,Credit Card,Refunded
+1011,C010,P110,Standing Desk,Furniture,1,599.99,599.99,2026-01-15,Hannah Irving,hannah.irving@email.com,San Jose,USA,PayPal,Delivered
+1012,C002,P111,Bluetooth Speaker,Electronics,2,49.99,99.98,2026-01-16,Jane Doe,jane.doe@email.com,Los Angeles,USA,PayPal,Delivered
+1013,C011,P112,Tablet Stand,Office,1,34.99,34.99,2026-01-17,Ivan Johnson,ivan.johnson@email.com,Austin,USA,Credit Card,Delivered
+1014,C012,P113,Wireless Charger,Electronics,3,19.99,59.97,2026-01-18,Julia King,julia.king@email.com,Jacksonville,USA,Debit Card,Delivered
+1015,C013,P114,LED Desk Lamp,Office,1,39.99,39.99,2026-01-19,Kevin Lee,kevin.lee@email.com,Fort Worth,USA,Credit Card,Delivered
+1016,C014,P115,Mouse Pad XL,Office,2,15.99,31.98,2026-01-20,Laura Martinez,laura.martinez@email.com,Columbus,USA,PayPal,Delivered
+1017,C015,P116,HDMI Cable 6ft,Electronics,5,8.99,44.95,2026-01-21,Michael Nelson,michael.nelson@email.com,Charlotte,USA,Credit Card,Delivered
+1018,C016,P117,USB Hub 7-Port,Electronics,1,29.99,,2026-01-22,Nancy Owens,nancy.owens@email.com,San Francisco,USA,Credit Card,Processing
+1019,C017,P118,Laptop Sleeve 15in,Accessories,1,24.99,24.99,2026-01-23,Oscar Perez,oscar.perez@email.com,Indianapolis,USA,Debit Card,Delivered
+1020,C018,P119,Portable SSD 1TB,Electronics,1,109.99,109.99,2026-01-24,Patricia Quinn,patricia.quinn@email.com,Seattle,USA,Credit Card,Delivered
+1021,C019,P120,Webcam Cover,Accessories,10,2.99,29.90,2026-01-25,Quincy Roberts,quincy.roberts@email.com,Denver,USA,PayPal,Delivered
+1022,C020,P121,Cable Management Kit,Office,1,18.99,18.99,2026-01-26,Rachel Smith,rachel.smith@email.com,Washington,USA,Credit Card,Delivered
+1023,C003,P122,Monitor Arm,Furniture,1,129.99,129.99,2026-01-27,Bob Wilson,bob.wilson@email.com,Chicago,USA,Credit Card,Delivered
+1024,C021,P123,Wireless Keyboard,Electronics,1,69.99,-69.99,2026-01-28,Sam Thompson,sam.thompson@email.com,Boston,USA,Credit Card,Refunded
+1025,C022,P124,Graphics Tablet,Electronics,1,249.99,249.99,2026-01-29,Tina Underwood,tina.underwood@email.com,Nashville,USA,PayPal,Delivered
+1026,C023,P101,Wireless Mouse,Electronics,1000,29.99,29990.00,2026-01-30,Ulysses Vance,ulysses.vance@email.com,Detroit,USA,Credit Card,Delivered
+1027,C024,P125,Docking Station,Electronics,1,179.99,179.99,2026-01-31,Victoria White,victoria.white@email.com,Oklahoma City,USA,Credit Card,Delivered
+1028,C025,P126,Laptop Cooling Pad,Accessories,1,35.99,35.99,2026-02-01,William Xavier,,Portland,USA,Debit Card,Delivered
+1029,C026,P127,Smart Power Strip,Electronics,2,44.99,89.98,2026-02-02,Xena Young,xena.young@email.com,Las Vegas,USA,Credit Card,Delivered
+1030,C027,P128,Microphone USB,Electronics,1,79.99,79.99,2026-02-03,Yolanda Zimmerman,yolanda.zimmerman@email.com,Memphis,USA,PayPal,Delivered
+1031,C028,P129,Ring Light,Electronics,1,49.99,49.99,2026-02-04,Adam Baker,adam.baker@email.com,Louisville,USA,Credit Card,Delivered
+1032,C029,P130,Document Scanner,Office,1,299.99,299.99,2026-02-05,Betty Carter,betty.carter@email.com,Baltimore,USA,Credit Card,Delivered
+1033,C030,P131,Label Printer,Office,1,89.99,,2026-02-06,Carl Davidson,carl.davidson@email.com,Milwaukee,USA,PayPal,Processing
+1034,C001,P132,Keyboard Wrist Rest,Accessories,2,16.99,33.98,2026-01-10,John Smith,john.smith@email.com,New York,USA,Credit Card,Delivered
+1035,C031,P133,Privacy Screen 24in,Accessories,1,59.99,59.99,2026-01-11,Debra Edwards,debra.edwards@email.com,Albuquerque,USA,Credit Card,Delivered
+1036,C032,P134,Portable Monitor 15in,Electronics,1,219.99,219.99,2026-01-12,Eric Franklin,eric.franklin@email.com,Tucson,USA,Debit Card,Delivered
+1037,C033,P135,Desk Mat XXL,Office,1,29.99,-29.99,2026-01-13,Faith Graham,faith.graham@email.com,Fresno,USA,Credit Card,Cancelled
+1038,C034,P136,Surge Protector,Electronics,1,34.99,34.99,2026-01-14,Gary Henderson,gary.henderson@email.com,Sacramento,USA,PayPal,Delivered
+1039,C035,P137,Network Switch 8-Port,Electronics,1,49.99,49.99,2026-01-15,Holly Irving,holly.irving@email.com,Long Beach,USA,Credit Card,Delivered
+1040,C036,P138,Ethernet Cable 50ft,Electronics,2,14.99,29.98,2026-01-16,Ian Jackson,ian.jackson@email.com,Kansas City,USA,Credit Card,Delivered
+1041,C037,P139,UPS Battery Backup,Electronics,1,149.99,149.99,2026-01-17,Jenny King,jenny.king@email.com,Mesa,USA,Debit Card,Delivered
+1042,C038,P140,Whiteboard 4x3ft,Office,1,89.99,89.99,2026-01-18,Kyle Lewis,kyle.lewis@email.com,Virginia Beach,USA,Credit Card,Delivered
+1043,C039,P141,Dry Erase Markers Set,Office,3,12.99,38.97,2026-01-19,Lisa Moore,lisa.moore@email.com,Atlanta,USA,PayPal,Delivered
+1044,C040,P142,Webcam Tripod,Accessories,1,22.99,22.99,2026-01-20,Mark Nelson,mark.nelson@email.com,Colorado Springs,USA,Credit Card,Delivered
+1045,C041,P143,Green Screen,Electronics,1,69.99,69.99,2026-01-21,Nora Owen,nora.owen@email.com,Omaha,USA,Credit Card,Delivered
+1046,C042,P144,Audio Interface,Electronics,1,199.99,199.99,2026-01-22,Oliver Parker,oliver.parker@email.com,Raleigh,USA,PayPal,Delivered
+1047,C043,P145,Studio Headphones,Electronics,1,149.99,149.99,2026-01-23,Paula Quinn,paula.quinn@email.com,Miami,USA,Credit Card,Delivered
+1048,C044,P146,Podcast Kit,Electronics,1,279.99,279.99,2026-01-24,Roger Scott,roger.scott@email.com,Oakland,USA,Debit Card,Delivered
+1049,C045,P147,Capture Card,Electronics,1,159.99,159.99,2026-01-25,Sarah Taylor,sarah.taylor@email.com,Minneapolis,USA,Credit Card,Delivered
+1050,C046,P148,Stream Deck,Electronics,1,149.99,149.99,2026-01-26,Thomas Underwood,thomas.underwood@email.com,Tulsa,USA,Credit Card,Delivered
